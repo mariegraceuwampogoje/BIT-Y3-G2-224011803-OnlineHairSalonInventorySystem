@@ -1,0 +1,21 @@
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs/temp
+*.log
+*.tmp
+cookies.txt
+*.cookie
+
+# PHP / env
+.env
+.env.*
+vendor/
+
+# Runtime/uploads/cache (if created)
+storage/
+cache/
+tmp/
